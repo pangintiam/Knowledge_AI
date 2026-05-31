@@ -1,0 +1,41 @@
+# LLM Wiki .gitignore
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.iml
+*.sublime-project
+*.sublime-workspace
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Obsidian (optional)
+.obsidian/
+*.canvas
+
+# Temp files
+*.tmp
+*.bak
+.*.swp
+
+# Keep all wiki files and raw sources
+!raw/
+!wiki/
+!*.md
+
+# But ignore system files in raw/
+raw/.DS_Store
+raw/Thumbs.db
